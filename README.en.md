@@ -1,3 +1,8 @@
+---
+
+### 📄 Файл `README.en.md` (Английский)
+
+```markdown
 # 🔍 Double Finder
 
 **Tool for detecting patient mix-up risks in a hospital**
@@ -37,7 +42,7 @@ Patients with identical or similar surnames may be hospitalized simultaneously. 
 
 ### 1. Install dependencies
 
-```bash
+```bash```
 pip install pandas openpyxl python-Levenshtein
 
 2. Prepare data
@@ -69,7 +74,7 @@ text
 
 reports/risk_report_YYYYMMDD_HHMMSS.xlsx
 
-📊 Report Structure
+## 📊 Report Structure
 
 The Excel report contains 4 sheets:
 Sheet	Content
@@ -85,7 +90,8 @@ Daily patients at risk	13.5
 New situation arises	every 1.1 days
 Average risk duration	7.3 days
 Risk per 1000 hospitalizations	25.8
-📁 Project Structure
+
+## 📁 Project Structure
 text
 
 double_finder/
@@ -97,7 +103,7 @@ double_finder/
 ├── README.md                          # Documentation
 └── requirements.txt                   # Dependencies
 
-🛠️ Technical Details
+## 🛠️ Technical Details
 Algorithms
 Function	Description
 parse_date()	Parsing dates in formats DD.MM.YYYY, YYYY-MM-DD, DD-MM-YYYY
@@ -113,7 +119,7 @@ pandas >= 1.3.0
 openpyxl >= 3.0.0
 python-Levenshtein >= 0.12.0
 
-📈 Statistics
+## 📈 Statistics
 
 Your main metric formula:
 text
@@ -126,7 +132,8 @@ Risk population	patient-days / period
 Frequency	number_of_groups / period
 Duration	sum_overlap_days / number_of_groups
 Risk per 1000 hospitalizations	(groups / hospitalizations) × 1000
-🔧 Versioning
+
+## 🔧 Versioning
 Version	Date	Changes
 v.1.0	10.06.2026	Basic name match search
 v.1.1	10.06.2026	Added hospitalization overlap check
@@ -146,7 +153,7 @@ Double Finder v6.0
 Finding patients at risk of confusion in a hospital
 """
 
-🤝 Contributing
+## 🤝 Contributing
 
 If you'd like to improve the script:
 
@@ -169,10 +176,11 @@ If you'd like to improve the script:
 
     Create a Pull Request
 
-📄 License
+## 📄 License
 
 Distributed under the MIT License. See the LICENSE file for details.
-📧 Contacts
+
+## 📧 Contacts
 
     ✉️ Email: skokovso@ya.ru
 
@@ -181,3 +189,4 @@ Distributed under the MIT License. See the LICENSE file for details.
     🐛 Report an issue: GitVerse Issues
 
     🔗 GitHub: github.com/skokovso/DoubleFinder
+
